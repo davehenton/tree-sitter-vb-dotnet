@@ -1,5 +1,4 @@
 {
-  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/grammar.schema.json",
   "name": "vb_dotnet",
   "rules": {
     "source_file": {
@@ -8002,65 +8001,25 @@
     }
   ],
   "conflicts": [
-    [
-      "type",
-      "invocation"
-    ],
-    [
-      "type"
-    ],
-    [
-      "new_expression"
-    ],
-    [
-      "type_argument_list"
-    ],
-    [
-      "property_declaration"
-    ],
-    [
-      "constructor_declaration"
-    ],
-    [
-      "method_declaration"
-    ],
-    [
-      "left_hand_side",
-      "expression"
-    ],
-    [
-      "label_statement",
-      "expression"
-    ],
-    [
-      "event_declaration"
-    ],
-    [
-      "if_statement"
-    ],
-    [
-      "type",
-      "array_type"
-    ],
-    [
-      "if_statement",
-      "binary_expression"
-    ],
-    [
-      "empty_statement",
-      "if_statement"
-    ],
-    [
-      "namespace_name",
-      "attribute"
-    ],
-    [
-      "namespace_name"
-    ]
+    ["type", "invocation"],
+    ["type"],
+    ["new_expression"],
+    ["type_argument_list"],
+    ["property_declaration"],
+    ["constructor_declaration"],
+    ["method_declaration"],
+    ["left_hand_side", "expression"],
+    ["label_statement", "expression"],
+    ["event_declaration"],
+    ["if_statement"],
+    ["type", "array_type"],
+    ["if_statement", "binary_expression"],
+    ["empty_statement", "if_statement"],
+    ["namespace_name", "attribute"],
+    ["namespace_name"]
   ],
   "precedences": [],
   "externals": [],
   "inline": [],
-  "supertypes": [],
-  "reserved": {}
+  "supertypes": []
 }
